@@ -1,33 +1,223 @@
-<!--lint disable awesome-heading awesome-github awesome-toc -->
+<h1 align="center">Awesome AI Agents 2026</h1>
 
-<div align="center">
-  <img src="assets/banner.svg" alt="Awesome AI Agents 2026" width="800">
-  <br><br>
+<p align="center">A curated map of AI agents, frameworks, and tools for 2025–2026.</p>
 
-  [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-  [![Stars](https://img.shields.io/github/stars/caramaschiHG/awesome-ai-agents-2026?style=flat-square&color=yellow)](https://github.com/caramaschiHG/awesome-ai-agents-2026/stargazers)
-  [![Last Update](https://img.shields.io/badge/last%20update-April%202026-blue?style=flat-square)]()
-  [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
-  [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg?style=flat-square)](http://creativecommons.org/publicdomain/zero/1.0/)
+<p align="center">
+  <a href="#1-the-project-in-brief"><strong>The project</strong></a> ·
+  <a href="#2-current-state">Current state</a> ·
+  <a href="#3-how-the-list-is-organized">Structure</a> ·
+  <a href="#4-repository-map">Repo map</a> ·
+  <a href="#5-how-to-use-and-contribute">Start</a> ·
+  <a href="#6-documentation-index">Docs</a> ·
+  <a href="#7-decisions-and-maintenance">Rules</a> ·
+  <a href="#catalog">Catalog</a>
+</p>
 
-  <h3>The most comprehensive list of AI agents, frameworks, and tools in 2026.</h3>
-  <h4>340+ resources across 20+ categories. Updated monthly.</h4>
+<p align="center">
+  <img src="./docs/readme/hero.svg" width="100%" alt="Awesome AI Agents 2026: dark violet banner with gold accents. Category labels on the left feed three agent nodes into a catalog hub labeled 20 categories and about 300 entries. On the right, the product name and a 2026 badge mark a public CC0 curated list." />
+</p>
 
-  <br>
+Awesome AI Agents 2026 is a **curated awesome-list**: one Markdown catalog of AI agents, frameworks, platforms, protocols, and related resources. Humans maintain the list. There is no runtime, no API, and no installed product in this repository.
 
-  <a href="#-coding-agents">Coding</a> · <a href="#-agent-frameworks">Frameworks</a> · <a href="#-browser--desktop-agents">Browser</a> · <a href="#-voice-agents">Voice</a> · <a href="#-creative-ai">Creative</a> · <a href="#-task--workflow-agents">Workflow</a> · <a href="#-customer-support--crm-agents">CRM</a> · <a href="#-data--research-agents">Research</a> · <a href="#-local--self-hosted-ai">Self-Hosted</a> · <a href="#-protocols--standards">Protocols</a>
+This public repository (`beausee/awesome-ai-agents-2026`) is a fork of [`caramaschiHG/awesome-ai-agents-2026`](https://github.com/caramaschiHG/awesome-ai-agents-2026). The license is [CC0 1.0](LICENSE) (public domain dedication).
 
-</div>
+## What the project aims for
+
+- **Breadth with a map.** Cover the agent ecosystem by category so a newcomer can find a starting point.
+- **Factual entries.** Short descriptions, working links, and pricing when known — not marketing copy.
+- **Active tools.** Prefer projects that are released, in beta, or open source and still maintained ([CONTRIBUTING.md](CONTRIBUTING.md)).
+- **Open contribution.** Additions and corrections land through pull requests on a branch.
+- **Readable source.** The catalog lives in this README. The file is the product.
+
+## What this project does not do
+
+It does not ship an agent framework, host models, store user data, or endorse every linked product. It does not guarantee that every link, price, or “NEW” label still matches the vendor’s site on any given day. Market stats and vendor claims in the catalog are reproduced from the list as written; they are not independently re-audited in this rewrite.
+
+> [!IMPORTANT]
+> **Status as of 29 November 2026.** On this fork, the **last content commits** that grow the catalog are dated **2 April 2026** (merge of PRs such as GNAP, iGPT, Prism Scanner, onUI, and many others). There is **no CI workflow** under `.github/` on `main`, and there is **no `AGENTS.md` / `CLAUDE.md`**. The previous README claimed “updated monthly” and “340+ resources”; both are corrected in [section 2](#2-current-state).
+
+> [!NOTE]
+> **Corrections in this README (29 November 2026).** (1) Entry count: a parse of linked table/bullet rows in the catalog finds **about 304 rows / 301 unique names**, not “340+”. (2) “Updated monthly” is **stale** relative to 29 November 2026 — no catalog commits after 2 April 2026 appear on this branch history. (3) Share links that pointed at the upstream owner are removed from the footer; this page describes **this** repository. (4) Duplicate names already present in the catalog (`DeerFlow`, `AI for Database`, `model-watchdog`) are left as-is in the list body and flagged here.
+
+This README is the landing page and the catalog. It is for someone who arrives cold. For contribution rules, [CONTRIBUTING.md](CONTRIBUTING.md) is the document that makes policy.
+
+## 1. The project in brief
+
+### Vision
+
+A single, public, CC0-licensed list that maps the 2025–2026 AI-agent landscape: coding agents, frameworks, browser and voice agents, creative tools, workflow builders, CRM and research agents, local/self-hosted stacks, multi-agent platforms, protocols, observability, open models, safety, governance, security, healthcare agents, and learning resources.
+
+### Problem
+
+Agent tooling moves quickly and scatters across vendor sites, GitHub, and newsletters. Newcomers need a **category map** and maintainers need a **clear contribution bar** (what belongs, what does not).
+
+### Principles (from [CONTRIBUTING.md](CONTRIBUTING.md))
+
+| Principle | Meaning |
+|---|---|
+| In scope | Agents, frameworks, platforms, and tools from 2025–2026 that are publicly available (released, beta, or open source) and actively maintained |
+| Out of scope | Abandoned projects (no updates in 6+ months), purely theoretical work without usable code, duplicates, and minor forks |
+| Format | Existing Markdown table (or list) shape; concise, factual description; current pricing when listed |
+| Process | Branch → edit the right section → open a pull request; alphabetical order within a section when required by the checklist |
+
+### Out of scope (product)
+
+No application server, no package to install, no clinical or patient workflows in this repository. Healthcare entries in the catalog are **links to external products**, not clinical advice or data.
+
+## 2. Current state
+
+> **Date of this status: 29 November 2026.** Grounded in the files on `main` / this branch tip and `git log`. If a later commit changes the catalog or docs, update this section in the same pull request.
+
+| Fact | Value | Source |
+|---|---|---|
+| Repository | Public fork `beausee/awesome-ai-agents-2026` | GitHub metadata |
+| Upstream | `caramaschiHG/awesome-ai-agents-2026` | GitHub `parent` |
+| License | CC0 1.0 Universal | [`LICENSE`](LICENSE) |
+| Default branch | `main` | Git |
+| Last catalog-oriented merges on history tip | 2 April 2026 | `git log` |
+| CI on `main` | None (no `.github/workflows`) | Tree |
+| Approximate catalog size | ~304 linked rows, ~301 unique names, 20 category sections (+ Market Stats, XVARY) | Parse of this README |
+| Contribution guide | Present | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| Hero / README assets | `docs/readme/hero.svg` (plus legacy `assets/banner.svg`) | Tree |
+
+### Journey of a contribution
+
+```mermaid
+flowchart TB
+    A["Find or propose a tool"] --> B["Read CONTRIBUTING.md"]
+    B --> C["Branch off main"]
+    C --> D["Edit the matching catalog section in README.md"]
+    D --> E["PR: link, description, pricing, alphabetical check"]
+    E --> F{{"Maintainer review"}}
+    F -->|merge| G["Catalog updated on main"]
+    F -->|changes requested| D
+    G --> H["Update status date in this README if the claim changes"]
+
+    classDef fact fill:#302b63,stroke:#ffd200,color:#fff
+    classDef gate fill:#0f0c29,stroke:#667eea,color:#fff
+    class A,B,C,D,E,G,H fact
+    class F gate
+```
+
+### Exists vs does not exist (29 November 2026)
+
+| Exists in this repo | Does not exist (yet) on this fork’s `main` |
+|---|---|
+| Root catalog `README.md` | Application code, packages, Docker |
+| `CONTRIBUTING.md` | `AGENTS.md` / `CLAUDE.md` |
+| `LICENSE` (CC0) | GitHub Actions / awesome-lint CI |
+| `assets/banner.svg` | `design/` product briefs |
+| `docs/readme/hero.svg` | Separate PRD / status JSON registry |
+
+## 3. How the list is organized
+
+The catalog is a **flat Markdown document**: top-level `##` categories, optional `###` subsections, then tables (or bullets) of links. There is no database. Structure:
+
+```mermaid
+flowchart TB
+    R["README.md catalog"] --> C1["Coding Agents"]
+    R --> C2["Agent Frameworks"]
+    R --> C3["Browser / Desktop"]
+    R --> C4["Voice / Creative / Workflow"]
+    R --> C5["CRM / Data / Local"]
+    R --> C6["Platforms / Protocols"]
+    R --> C7["Observability / Models / Safety"]
+    R --> C8["Governance / Security / Health"]
+    R --> C9["Learning / Communities / Stats"]
+    C1 --> T["Tables: name · description · pricing"]
+    C2 --> T
+    C6 --> T
+
+    classDef hub fill:#0f0c29,stroke:#ffd200,color:#fff
+    classDef cat fill:#302b63,stroke:#667eea,color:#fff
+    classDef leaf fill:#24243e,stroke:#a0a0c0,color:#fff
+    class R hub
+    class C1,C2,C3,C4,C5,C6,C7,C8,C9 cat
+    class T leaf
+```
+
+Legacy banner art remains at [`assets/banner.svg`](assets/banner.svg) (dark violet `#0f0c29` / `#302b63`, gold `#f7971e`–`#ffd200`, purple `#667eea` / `#764ba2`). The README hero reuses that palette in [`docs/readme/hero.svg`](docs/readme/hero.svg).
+
+## 4. Repository map
+
+| Path | What it contains | Read first |
+|---|---|---|
+| [`README.md`](README.md) | Landing page **and** full catalog | Yes — start here |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Scope, format, PR checklist | Before any PR |
+| [`LICENSE`](LICENSE) | CC0 1.0 | Legal reuse |
+| [`assets/banner.svg`](assets/banner.svg) | Legacy header artwork | Visual reference |
+| [`docs/readme/hero.svg`](docs/readme/hero.svg) | Current README hero | Linked above |
+| `.gitignore` | Ignore rules | — |
+
+## 5. How to use and contribute
+
+There is nothing to compile. To **read** the list:
+
+```bash
+git clone https://github.com/beausee/awesome-ai-agents-2026.git
+cd awesome-ai-agents-2026
+# open README.md in your editor or on GitHub
+```
+
+To **contribute** an entry (exact process from [CONTRIBUTING.md](CONTRIBUTING.md)):
+
+```bash
+git checkout -b add-tool-name
+# edit README.md — correct section, table format
+git add README.md
+git commit -m "Add ToolName to <section>"
+git push -u origin add-tool-name
+# open a pull request on GitHub
+```
+
+PR checklist (from CONTRIBUTING): alphabetical order in the section, valid official link, concise factual description, current pricing, no promotional language.
+
+| Command | Purpose |
+|---|---|
+| `git clone https://github.com/beausee/awesome-ai-agents-2026.git` | Get the catalog locally |
+| `git checkout -b add-tool-name` | Contribution branch |
+| Edit `README.md` | Only catalog surface on `main` today |
+| Open a PR | Review and merge path |
+
+> [!CAUTION]
+> Do not commit secrets, credentials, or any patient/clinical data. This repository is a public link list.
+
+## 6. Documentation index
+
+**Status as of 29 November 2026.**
+
+| Document | Role | Notes |
+|---|---|---|
+| [README.md](README.md) | Landing + catalog | This file |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution policy | Canonical for PR rules |
+| [LICENSE](LICENSE) | CC0 1.0 | SPDX displayed as “Other” / NOASSERTION on GitHub; file text is CC0 |
+| [docs/readme/hero.svg](docs/readme/hero.svg) | Hero illustration | Relative `./docs/readme/` path |
+
+A branch named `maintainer-quality-upgrade` on the remote contains draft maintainer/issue templates ahead of `main`; those files are **not** on `main` as of this status date and are not claimed as shipped documentation here.
+
+## 7. Decisions and maintenance
+
+| Decision | Date | Follow-up |
+|---|---|---|
+| Host the catalog as a single root `README.md` awesome-list | Inherited from upstream | Keep categories in one file unless a later PR splits deliberately |
+| License under CC0 1.0 | Inherited | Keep `LICENSE` in sync with any SPDX tooling |
+| README visual standard: Ma Carte Soleil-style landing (no badge row) | 29 November 2026 | Hero under `docs/readme/`; status dated in alerts + footer |
+| Contribution rules live in `CONTRIBUTING.md` | Inherited | README links; does not replace that file |
+
+### Rules for changing this repository
+
+1. Work on a **branch**; do not push straight to `main` for normal contributions.
+2. Land documentation with the change that makes it true — **same pull request**.
+3. If a **step, path, document, or start command** changes, **update this README in the same pull request**.
+4. If project state changes (counts, last-update claims, new docs), update the dated status in [section 2](#2-current-state) and the footer date in that same PR.
+5. Never add shields.io / badge spam to replace a dated status callout.
 
 ---
 
-> **340+ tools. 20+ categories. Updated monthly.** Star to stay updated. [Contributions welcome!](#contributing)
+## Catalog
 
----
+Jump to a category:
 
-## Contents
-
-- [GNAP](https://github.com/farol-team/gnap) — Git-Native Agent Protocol: coordinate AI agent teams with 4 JSON files in a git repo. No server, no database. Any agent that can git push can participate. MIT licensed.
 - [Coding Agents](#-coding-agents) — IDE, Terminal, Autonomous, Code Review, App Builders
 - [Agent Frameworks](#-agent-frameworks) — General, Multi-Agent, Lightweight
 - [Browser and Desktop Agents](#-browser--desktop-agents) — Consumer, Infrastructure
@@ -42,14 +232,16 @@
 - [Observability and Evaluation](#-observability--evaluation)
 - [Open-Source Models for Agents](#-open-source-models-for-agents)
 - [AI Safety and Guardrails](#-ai-safety--guardrails)
-- [AI Governance and Compliance](#-ai-governance--compliance) ⭐ NEW
+- [AI Governance and Compliance](#-ai-governance--compliance)
 - [Cybersecurity Agents](#-cybersecurity-agents)
-- [Healthcare and Therapy Agents](#-healthcare-and-therapy-agents)
+- [Healthcare and Therapy Agents](#-healthcare--therapy-agents)
 - [Learning Resources](#-learning-resources)
 - [Newsletters and Communities](#-newsletters--communities)
 - [Market Stats 2026](#-market-stats-2026)
+- [XVARY Stock Research](#xvary-stock-research)
 
----
+Featured protocol also linked historically from the old Contents block: [GNAP](https://github.com/farol-team/gnap) — Git-Native Agent Protocol (coordinate agent teams with JSON files in git).
+
 
 ## 🖥 Coding Agents
 
@@ -650,23 +842,19 @@
 - [XVARY Stock Research](https://github.com/xvary-research/claude-code-stock-analysis-skill) — Claude Code skill for public SEC EDGAR + market data: `/analyze`, `/score`, `/compare`. MIT.
 
 
-## Contributing
-
-Contributions welcome! Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
-
-1. Fork this repo
-2. Add your resource in the right section
-3. Submit a PR with description
-
-Looking for: new tools (2025-2026), corrections, new categories, translations.
-
 ---
 
-<div align="center">
-  <br>
-  <strong>Star ⭐ and share if this helped!</strong>
-  <br><br>
-  <a href="https://twitter.com/intent/tweet?text=Awesome%20AI%20Agents%202026%20-%20340%2B%20tools%20across%2020%2B%20categories&url=https://github.com/caramaschiHG/awesome-ai-agents-2026">Share on X</a> · <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://github.com/caramaschiHG/awesome-ai-agents-2026">Share on LinkedIn</a>
-  <br><br>
-  <sub>April 2026 · 340+ resources · Made with love by the community</sub>
-</div>
+## Short glossary
+
+| Term | Meaning here |
+|---|---|
+| Awesome-list | A curated Markdown catalog of links, in the tradition of `sindresorhus/awesome` |
+| Catalog | The category sections inside this README |
+| Agent | Software that uses a model plus tools/actions to pursue a goal (as marketed by each linked project) |
+| MCP | Model Context Protocol — open standard for tool access, listed under Protocols |
+| CC0 | Creative Commons public domain dedication used by this repo’s `LICENSE` |
+| Upstream | The parent repository `caramaschiHG/awesome-ai-agents-2026` |
+
+<p align="center">
+  <sub>Awesome AI Agents 2026 — public CC0 curated list. Fork of caramaschiHG/awesome-ai-agents-2026. This README describes the state of 29 November 2026.</sub>
+</p>
